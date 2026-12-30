@@ -1,0 +1,429 @@
+{
+  "schema_version": 1,
+  "scope": "Guild — gouvernance professionnelle, culture juste, facteurs humains, sécurité des soins, évaluation par les pairs et apprentissage institutionnel",
+  "sources": [
+    {
+      "id": "cmq-evaluation-acte",
+      "title": "L’évaluation de l’acte médical — guide d’exercice",
+      "author": "Collège des médecins du Québec",
+      "year": "2013",
+      "lang": "fr",
+      "jurisdiction": "QC",
+      "topics": [
+        "peer-review",
+        "quality",
+        "governance"
+      ],
+      "type": "guide",
+      "url": "https://cms.cmq.org/files/documents/Guides/p-1-2013-08-01-fr-evaluation-acte-medical.pdf",
+      "download": "https://cms.cmq.org/files/documents/Guides/p-1-2013-08-01-fr-evaluation-acte-medical.pdf",
+      "rights": "Document publiquement offert; vérifier les conditions du CMQ et l’actualité du guide avant utilisation."
+    },
+    {
+      "id": "canada-incident-framework-fr",
+      "title": "Cadre canadien d’analyse des incidents",
+      "author": "Incident Analysis Collaborating Parties / ICSP",
+      "year": "2012",
+      "lang": "fr",
+      "jurisdiction": "CA",
+      "topics": [
+        "just-culture",
+        "human-factors",
+        "incident-learning"
+      ],
+      "type": "guide",
+      "url": "https://www.healthcareexcellence.ca/fr/ressources/analyse-des-incidents-lies-a-la-securite-des-patients",
+      "download": "https://www.healthcareexcellence.ca/media/uaidbzkl/canadian-incident-analysis-framework-fr-final-ua.pdf",
+      "rights": "Téléchargement public; conditions de la publication à respecter, redistribution non présumée."
+    },
+    {
+      "id": "has-eias-fr",
+      "title": "L’analyse des événements indésirables associés aux soins (EIAS)",
+      "author": "Haute Autorité de santé",
+      "year": "2026",
+      "lang": "fr",
+      "jurisdiction": "FR",
+      "topics": [
+        "incident-learning",
+        "human-factors",
+        "just-culture"
+      ],
+      "type": "guide",
+      "url": "https://www.has-sante.fr/upload/docs/application/pdf/2026-04/dir2/guide_lanalyse_des_evenements_indesirables_associes_aux_soins_eias.pdf",
+      "download": "https://www.has-sante.fr/upload/docs/application/pdf/2026-04/dir2/guide_lanalyse_des_evenements_indesirables_associes_aux_soins_eias.pdf",
+      "rights": "Publication publique; vérifier droits de réutilisation sur le site HAS."
+    },
+    {
+      "id": "who-incident-reporting",
+      "title": "Patient safety incident reporting and learning systems: technical report and guidance",
+      "author": "World Health Organization",
+      "year": "2020",
+      "lang": "en",
+      "jurisdiction": "INT",
+      "topics": [
+        "incident-learning",
+        "governance",
+        "quality"
+      ],
+      "type": "guide",
+      "url": "https://www.who.int/publications/i/item/9789240010338",
+      "download": "https://iris.who.int/server/api/core/bitstreams/49947589-0a06-4708-8cc9-379bc8d2f9f2/content",
+      "rights": "Téléchargement proposé par l’OMS; vérifier la licence exacte dans le PDF."
+    },
+    {
+      "id": "who-global-action-plan",
+      "title": "Global Patient Safety Action Plan 2021–2030",
+      "author": "World Health Organization",
+      "year": "2021",
+      "lang": "en",
+      "jurisdiction": "INT",
+      "topics": [
+        "governance",
+        "quality",
+        "patient-safety"
+      ],
+      "type": "strategy",
+      "url": "https://www.who.int/publications/i/item/9789240032705",
+      "download": "https://iris.who.int/bitstream/handle/10665/343477/9789240032705-eng.pdf",
+      "rights": "CC BY-NC-SA 3.0 IGO, selon la notice OMS; vérifier les exclusions."
+    },
+    {
+      "id": "who-curriculum",
+      "title": "Patient safety curriculum guide: multi-professional edition",
+      "author": "World Health Organization",
+      "year": "2011",
+      "lang": "en",
+      "jurisdiction": "INT",
+      "topics": [
+        "training",
+        "patient-safety",
+        "human-factors"
+      ],
+      "type": "guide",
+      "url": "https://www.who.int/publications/i/item/9789241501958",
+      "download": "https://iris.who.int/bitstream/handle/10665/44641/9789241501958_eng.pdf",
+      "rights": "Téléchargement public; vérifier les droits dans le PDF."
+    },
+    {
+      "id": "leape-making-healthcare-safe",
+      "title": "Making Healthcare Safe: The Story of the Patient Safety Movement",
+      "author": "Lucian L. Leape",
+      "year": "2021",
+      "lang": "en",
+      "jurisdiction": "US",
+      "topics": [
+        "just-culture",
+        "patient-safety",
+        "peer-review",
+        "disclosure"
+      ],
+      "type": "book",
+      "doi": "10.1007/978-3-030-71123-8",
+      "url": "https://link.springer.com/book/10.1007/978-3-030-71123-8",
+      "download": "https://link.springer.com/content/pdf/10.1007/978-3-030-71123-8.pdf",
+      "rights": "CC BY 4.0; certaines images tierces sont exclues."
+    },
+    {
+      "id": "vincent-amalberti-safer-healthcare",
+      "title": "Safer Healthcare: Strategies for the Real World",
+      "author": "Charles Vincent; René Amalberti",
+      "year": "2016",
+      "lang": "en",
+      "jurisdiction": "INT",
+      "topics": [
+        "patient-safety",
+        "human-factors",
+        "quality",
+        "incident-learning"
+      ],
+      "type": "book",
+      "doi": "10.1007/978-3-319-25559-0",
+      "url": "https://link.springer.com/book/10.1007/978-3-319-25559-0",
+      "download": "https://link.springer.com/content/pdf/10.1007/978-3-319-25559-0.pdf",
+      "rights": "Livre en accès libre; vérifier la licence et les exclusions dans le PDF."
+    },
+    {
+      "id": "qc-governance-law",
+      "title": "Loi sur la gouvernance du système de santé et de services sociaux (G-1.021)",
+      "author": "Éditeur officiel du Québec",
+      "year": "courante",
+      "lang": "fr",
+      "jurisdiction": "QC",
+      "topics": [
+        "governance",
+        "confidentiality",
+        "accountability",
+        "disclosure"
+      ],
+      "type": "law",
+      "url": "https://www.legisquebec.gouv.qc.ca/fr/document/lc/G-1.021",
+      "download": "https://www.legisquebec.gouv.qc.ca/fr/pdf/lc/G-1.021.pdf",
+      "rights": "Texte législatif; vérifier version, entrée en vigueur et conditions de reproduction. Non un avis juridique."
+    },
+    {
+      "id": "qc-medical-code",
+      "title": "Code de déontologie des médecins (M-9, r. 17)",
+      "author": "Éditeur officiel du Québec",
+      "year": "courante",
+      "lang": "fr",
+      "jurisdiction": "QC",
+      "topics": [
+        "accountability",
+        "governance",
+        "confidentiality",
+        "disclosure"
+      ],
+      "type": "law",
+      "url": "https://www.legisquebec.gouv.qc.ca/fr/pdf/rc/M-9%2C%20R.%2017%20.pdf",
+      "download": "https://www.legisquebec.gouv.qc.ca/fr/pdf/rc/M-9%2C%20R.%2017%20.pdf",
+      "rights": "Texte officiel; valider la version et les obligations avec une personne habilitée."
+    },
+    {
+      "id": "qc-health-info-law",
+      "title": "Loi sur les renseignements de santé et de services sociaux (R-22.1)",
+      "author": "Éditeur officiel du Québec",
+      "year": "courante",
+      "lang": "fr",
+      "jurisdiction": "QC",
+      "topics": [
+        "confidentiality",
+        "governance",
+        "accountability"
+      ],
+      "type": "law",
+      "url": "https://www.legisquebec.gouv.qc.ca/fr/pdf/lc/R-22.1.pdf",
+      "download": "https://www.legisquebec.gouv.qc.ca/fr/pdf/lc/R-22.1.pdf",
+      "rights": "Texte officiel; valider la version et les conditions d’application."
+    },
+    {
+      "id": "qc-info-sante",
+      "title": "Limiter l’accès aux renseignements de santé et de services sociaux",
+      "author": "Gouvernement du Québec",
+      "year": "courante",
+      "lang": "fr",
+      "jurisdiction": "QC",
+      "topics": [
+        "confidentiality",
+        "governance"
+      ],
+      "type": "institutional-page",
+      "url": "https://www.quebec.ca/sante/vos-informations-de-sante/loi-renseignements-sante-services-sociaux",
+      "rights": "Notice et lien uniquement."
+    },
+    {
+      "id": "dekker-restorative",
+      "title": "Restorative Just Culture: From Disciplinary Action to Meaningful Accountability, 4th ed.",
+      "author": "Sidney Dekker",
+      "year": "2025",
+      "lang": "en",
+      "jurisdiction": "INT",
+      "topics": [
+        "just-culture",
+        "accountability",
+        "governance"
+      ],
+      "type": "book",
+      "url": "https://www.routledge.com/Restorative-Just-Culture-From-Disciplinary-Action-to-Meaningful-Accoun/Dekker/p/book/9781032868233",
+      "rights": "Notice bibliographique; ouvrage commercial, pas de téléchargement."
+    },
+    {
+      "id": "dekker-field-guide",
+      "title": "The Field Guide to Understanding Human Error, 3rd ed.",
+      "author": "Sidney Dekker",
+      "year": "2014",
+      "lang": "en",
+      "jurisdiction": "INT",
+      "topics": [
+        "human-factors",
+        "incident-learning",
+        "just-culture"
+      ],
+      "type": "book",
+      "url": "https://www.routledge.com/The-Field-Guide-to-Understanding-Human-Error/Hollnagel/p/book/9781472439055",
+      "rights": "Notice bibliographique; ouvrage commercial."
+    },
+    {
+      "id": "reason-human-error",
+      "title": "Human Error",
+      "author": "James Reason",
+      "year": "1990",
+      "lang": "en",
+      "jurisdiction": "INT",
+      "topics": [
+        "human-factors",
+        "incident-learning"
+      ],
+      "type": "book",
+      "doi": "10.1017/CBO9781139062367",
+      "url": "https://doi.org/10.1017/CBO9781139062367",
+      "rights": "Notice bibliographique; ouvrage commercial."
+    },
+    {
+      "id": "reason-erreur-humaine-fr",
+      "title": "L’erreur humaine (traduction de Jean-Michel Hoc)",
+      "author": "James Reason",
+      "year": "1993",
+      "lang": "fr",
+      "jurisdiction": "INT",
+      "topics": [
+        "human-factors",
+        "incident-learning"
+      ],
+      "type": "book",
+      "url": "https://catalogue.bnf.fr/ark:/12148/cb355853656",
+      "rights": "Notice bibliographique; ouvrage commercial."
+    },
+    {
+      "id": "reason-organizational-accidents",
+      "title": "Managing the Risks of Organizational Accidents",
+      "author": "James Reason",
+      "year": "1997",
+      "lang": "en",
+      "jurisdiction": "INT",
+      "topics": [
+        "human-factors",
+        "governance",
+        "incident-learning"
+      ],
+      "type": "book",
+      "url": "https://www.routledge.com/Managing-the-Risks-of-Organizational-Accidents/Reason/p/book/9781840141054",
+      "rights": "Notice bibliographique; ouvrage commercial."
+    },
+    {
+      "id": "marder-peer-review",
+      "title": "Effective Peer Review, 4th ed.",
+      "author": "Robert J. Marder",
+      "year": "2017",
+      "lang": "en",
+      "jurisdiction": "US",
+      "topics": [
+        "peer-review",
+        "accountability",
+        "quality"
+      ],
+      "type": "book",
+      "url": "https://hcmarketplace.com/msp-week/effective-peer-review",
+      "rights": "Notice bibliographique; ouvrage commercial et cadre américain."
+    },
+    {
+      "id": "edmondson-fearless",
+      "title": "The Fearless Organization",
+      "author": "Amy C. Edmondson",
+      "year": "2018",
+      "lang": "en",
+      "jurisdiction": "INT",
+      "topics": [
+        "psychological-safety",
+        "just-culture",
+        "training"
+      ],
+      "type": "book",
+      "url": "https://www.wiley.com/en-ca/shop/general-introductory-business-management/the-fearless-organization-creating-psychological-safety-in-the-workplace-for-learning-innovation-and-growth-p-9781119477266",
+      "rights": "Notice bibliographique; ouvrage commercial."
+    },
+    {
+      "id": "iom-to-err-is-human",
+      "title": "To Err Is Human: Building a Safer Health System",
+      "author": "Institute of Medicine",
+      "year": "2000",
+      "lang": "en",
+      "jurisdiction": "US",
+      "topics": [
+        "patient-safety",
+        "human-factors",
+        "governance"
+      ],
+      "type": "report",
+      "doi": "10.17226/9728",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK225182/",
+      "rights": "Consultation intégrale publique en ligne; notice uniquement (droits de reproduction non présumés)."
+    },
+    {
+      "id": "iom-learning-health",
+      "title": "Best Care at Lower Cost: The Path to Continuously Learning Health Care in America",
+      "author": "Institute of Medicine",
+      "year": "2013",
+      "lang": "en",
+      "jurisdiction": "US",
+      "topics": [
+        "learning-health",
+        "quality",
+        "governance"
+      ],
+      "type": "report",
+      "doi": "10.17226/13444",
+      "url": "https://www.ncbi.nlm.nih.gov/books/NBK207225/",
+      "rights": "Consultation publique en ligne; notice uniquement."
+    },
+    {
+      "id": "ahrq-culture-safety",
+      "title": "Culture of Safety",
+      "author": "UC Davis PSNet Editorial Team / AHRQ",
+      "year": "2024",
+      "lang": "en",
+      "jurisdiction": "US",
+      "topics": [
+        "just-culture",
+        "psychological-safety",
+        "patient-safety"
+      ],
+      "type": "institutional-page",
+      "url": "https://psnet.ahrq.gov/primer/culture-safety",
+      "rights": "Notice et lien uniquement."
+    },
+    {
+      "id": "amalberti-piloter",
+      "title": "Piloter la sécurité",
+      "author": "René Amalberti",
+      "year": "2013",
+      "lang": "fr",
+      "jurisdiction": "INT",
+      "topics": [
+        "human-factors",
+        "governance"
+      ],
+      "type": "book",
+      "doi": "10.1007/978-2-8178-0369-2",
+      "url": "https://link.springer.com/book/10.1007/978-2-8178-0369-2",
+      "rights": "Notice bibliographique; pas de téléchargement automatique."
+    }
+  ],
+  "discovery": [
+    {
+      "topic": "just-culture",
+      "query": "(\"just culture\" OR \"restorative just culture\" OR \"non-punitive reporting\") AND (hospital OR healthcare OR \"patient safety\")"
+    },
+    {
+      "topic": "human-factors",
+      "query": "(\"human factors\" OR \"systems approach\" OR \"resilience engineering\") AND (\"medical error\" OR \"patient safety\")"
+    },
+    {
+      "topic": "incident-learning",
+      "query": "(\"incident reporting\" OR \"root cause analysis\" OR \"morbidity and mortality conference\") AND (hospital OR clinical)"
+    },
+    {
+      "topic": "peer-review",
+      "query": "(\"peer review\" OR \"professional practice evaluation\" OR \"audit and feedback\") AND (physician OR clinician OR medical) AND (quality OR performance OR safety)"
+    },
+    {
+      "topic": "psychological-safety",
+      "query": "(\"psychological safety\" OR \"speaking up\" OR \"second victim\") AND (hospital OR healthcare)"
+    },
+    {
+      "topic": "learning-health",
+      "query": "(\"learning health system\" OR \"continuous quality improvement\") AND (healthcare OR hospital)"
+    },
+    {
+      "topic": "governance",
+      "query": "(\"clinical governance\" OR \"professional accountability\") AND (hospital OR healthcare)"
+    },
+    {
+      "topic": "confidentiality",
+      "query": "(\"peer review\" OR \"incident reporting\") AND (confidentiality OR disclosure OR privilege) AND (medical OR healthcare)"
+    },
+    {
+      "topic": "training",
+      "query": "(\"continuing professional development\" OR \"reflective practice\") AND (physician OR clinician) AND (safety OR quality)"
+    }
+  ]
+}
